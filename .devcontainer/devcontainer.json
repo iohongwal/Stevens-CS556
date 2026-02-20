@@ -1,0 +1,13 @@
+{
+	"name": "Python3.13 & LaTeX Dev Container",
+	"image": "mcr.microsoft.com/devcontainers/python:3.13",
+	"remoteUser": "root",
+	"postCreateCommand": "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y texlive python3-venv git-lfs && git lfs install",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"James-Yu.latex-workshop"
+			]
+		}
+	}
+}
